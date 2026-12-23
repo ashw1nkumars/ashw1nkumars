@@ -1,23 +1,9 @@
-<div align="center">
-  <a href="https://github.com/ashw1nkumars/akpixelart">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.gif">
-      <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.gif">
-      <img alt="My last year on GitHub drawn as a field of glyphs: a black hole with every active day orbiting it" src="assets/activity-dark.gif" width="100%">
-    </picture>
-  </a>
-</div>
-
 <h1 align="center"><samp>ashwin kumar</samp></h1>
 
 <p align="center">
   <samp>engineering at <a href="https://getvocal.ai">GetVocal AI</a> · real-time voice AI · LLM agents · distributed Python</samp>
   <br>
   <samp><a href="https://dyn-portfolio-omega.vercel.app/">portfolio</a> · <a href="https://www.linkedin.com/in/ashwin-kumar/">linkedin</a> · <a href="https://instagram.com/absentashwin">instagram</a></samp>
-</p>
-
-<p align="center">
-  <sub><samp>The picture is my last year on GitHub, drawn by <a href="https://github.com/ashw1nkumars/akpixelart">akpixelart</a>. Every active day is a particle in orbit, and the centre grows from dust to a black hole with the contribution count.</samp></sub>
 </p>
 
 ## <samp>about</samp>
@@ -28,6 +14,68 @@
 - Going deep on **LLM agents, real-time voice AI and distributed Python backends**
 - Ask me about real-time voice AI, LLM agents (MCP / A2A), telephony (DTMF / IVR / SIP), TTS and STT pipelines, and distributed Python / FastAPI backends
 - Into games, sports and problem solving
+
+## <samp>at work</samp>
+
+Real-time AI voice and chat agents, the hard parts:
+
+- **LLM-driven conversation-graph builder** - an onboarding engine that generates whole decision-tree conversation flows (nodes, typed variables, conditional routing) from a plain business brief, via multi-pass LLM prompting with topology validation, consistency checks, and cross-agent and cross-language auto-sync
+- **Self-driving call simulation for continuous learning** - a brand-new agent has no calls to learn from, so I manufacture them: one LLM probes the agent's weakest uncovered scenario while another role-plays the customer, producing labeled synthetic transcripts, plus a calls-audit pipeline that classifies exactly where agents break down (stalled graphs, repetitive loops, deficient outcomes)
+- **An in-cluster AI investigation agent** - triages, diagnoses and performs maintenance over production incidents on its own by correlating Loki logs, read-only DB and Redis state, and source code, over the kagent and Agent-to-Agent (A2A) protocol with MCP tools; built end to end across the task runner, backend API, data model, Kubernetes and ArgoCD config, and a React UI
+- **Voice reliability, the invisible kind** - killing dead-air and barge-in races so fillers never talk over a speaking user, surviving a Redis reconnect-storm cascade in the TTS websocket path, and detecting dead outbound RTP legs under live traffic
+- **Distributed webhook delivery** - concurrency-safe event dispatch with a Redis Lua sliding-window rate limiter and dedup locks so parallel workers never double-fire
+- **Low-level real-time audio (Web Audio / AudioWorklet)** - glitch-free live-call playback: buffer-underrun handling, resume watermarks, and fade-ins to kill audible clicks
+- **Multi-provider TTS layer** - bring-your-own-key text-to-speech across several vendors, with runtime EU and US data-residency routing
+
+## <samp>stack</samp>
+
+<samp>python · typescript · javascript · c# · java · php</samp>
+<br>
+<samp>fastapi · node · express · vue · .net · postgres · mysql · redis · docker · kubernetes · gcp · prometheus · grafana</samp>
+
+## <samp>activity</samp>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/main/github-metrics.svg" alt="isometric contribution calendar" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake.svg">
+    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/main/doomed-dog.svg" alt="doomed dog ascii art" width="440" />
+</div>
+
+## <samp>the last year</samp>
+
+<div align="center">
+  <a href="https://github.com/ashw1nkumars/akpixelart">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.gif">
+      <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.gif">
+      <img alt="My last year on GitHub drawn as a field of glyphs: a black hole with every active day orbiting it" src="assets/activity-dark.gif" width="100%">
+    </picture>
+  </a>
+</div>
+
+<p align="center">
+  <sub><samp>The picture is my last year on GitHub, drawn by <a href="https://github.com/ashw1nkumars/akpixelart">akpixelart</a>. Every active day is a particle in orbit, and the centre grows from dust to a black hole with the contribution count.</samp></sub>
+</p>
 
 ## <samp>side projects</samp>
 
@@ -97,49 +145,3 @@
     </td>
   </tr>
 </table>
-
-## <samp>at work</samp>
-
-Real-time AI voice and chat agents, the hard parts:
-
-- **LLM-driven conversation-graph builder** - an onboarding engine that generates whole decision-tree conversation flows (nodes, typed variables, conditional routing) from a plain business brief, via multi-pass LLM prompting with topology validation, consistency checks, and cross-agent and cross-language auto-sync
-- **Self-driving call simulation for continuous learning** - a brand-new agent has no calls to learn from, so I manufacture them: one LLM probes the agent's weakest uncovered scenario while another role-plays the customer, producing labeled synthetic transcripts, plus a calls-audit pipeline that classifies exactly where agents break down (stalled graphs, repetitive loops, deficient outcomes)
-- **An in-cluster AI investigation agent** - triages, diagnoses and performs maintenance over production incidents on its own by correlating Loki logs, read-only DB and Redis state, and source code, over the kagent and Agent-to-Agent (A2A) protocol with MCP tools; built end to end across the task runner, backend API, data model, Kubernetes and ArgoCD config, and a React UI
-- **Voice reliability, the invisible kind** - killing dead-air and barge-in races so fillers never talk over a speaking user, surviving a Redis reconnect-storm cascade in the TTS websocket path, and detecting dead outbound RTP legs under live traffic
-- **Distributed webhook delivery** - concurrency-safe event dispatch with a Redis Lua sliding-window rate limiter and dedup locks so parallel workers never double-fire
-- **Low-level real-time audio (Web Audio / AudioWorklet)** - glitch-free live-call playback: buffer-underrun handling, resume watermarks, and fade-ins to kill audible clicks
-- **Multi-provider TTS layer** - bring-your-own-key text-to-speech across several vendors, with runtime EU and US data-residency routing
-
-## <samp>stack</samp>
-
-<samp>python · typescript · javascript · c# · java · php</samp>
-<br>
-<samp>fastapi · node · express · vue · .net · postgres · mysql · redis · docker · kubernetes · gcp · prometheus · grafana</samp>
-
-## <samp>activity</samp>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/main/github-metrics.svg" alt="isometric contribution calendar" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake.svg">
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/output/pacman-contribution-graph.svg">
-  </picture>
-</div>
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ashw1nkumars/ashw1nkumars/main/doomed-dog.svg" alt="doomed dog ascii art" width="440" />
-</div>
