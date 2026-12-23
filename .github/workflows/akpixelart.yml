@@ -1,0 +1,59 @@
+name: akpixelart
+
+# Redraws the activity art at the top of the README every night.
+# It only runs when the AKPIXELART_TOKEN secret exists: a personal access token that can
+# read private contribution counts. Without it the committed art is left as it is, because
+# the built-in token only sees public contributions and would draw a much smaller picture.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    env:
+      ART_TOKEN: ${{ secrets.AKPIXELART_TOKEN }}
+    steps:
+      - name: Check for the personal token
+        id: gate
+        run: |
+          if [ -n "$ART_TOKEN" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No AKPIXELART_TOKEN secret. Keeping the committed art."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - name: Draw the dark variant
+        if: steps.gate.outputs.run == 'true'
+        uses: ashw1nkumars/akpixelart@main
+        with:
+          out: assets/activity-dark.gif
+          ink: "#e6edf3"
+          background: "#0d1117"
+          token: ${{ secrets.AKPIXELART_TOKEN }}
+
+      - name: Draw the light variant
+        if: steps.gate.outputs.run == 'true'
+        uses: ashw1nkumars/akpixelart@main
+        with:
+          out: assets/activity-light.gif
+          ink: "#1f2328"
+          background: "#ffffff"
+          token: ${{ secrets.AKPIXELART_TOKEN }}
+
+      - name: Commit the new art
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-dark.gif assets/activity-light.gif
+          git diff --cached --quiet || git commit -m "Update activity art"
+          git push
