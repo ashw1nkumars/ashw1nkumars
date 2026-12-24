@@ -3,7 +3,7 @@
 <p align="center">
   <samp>engineering at <a href="https://getvocal.ai">GetVocal AI</a> · real-time voice AI · LLM agents · distributed Python</samp>
   <br>
-  <samp><a href="https://dyn-portfolio-omega.vercel.app/">portfolio</a> · <a href="https://www.linkedin.com/in/ashwin-kumar/">linkedin</a> · <a href="https://instagram.com/absentashwin">instagram</a></samp>
+  <samp><a href="https://ak64bit.vercel.app/">portfolio</a> · <a href="https://www.linkedin.com/in/ashwin-kumar/">linkedin</a> · <a href="https://instagram.com/absentashwin">instagram</a></samp>
 </p>
 
 ## <samp>about</samp>
