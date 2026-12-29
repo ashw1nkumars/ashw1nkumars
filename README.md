@@ -82,12 +82,21 @@ Real-time AI voice and chat agents, the hard parts:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/ashw1nkumars/paper2sim"><img src="assets/paper2sim-v2.png" alt="paper2sim: a paper sheet with the extracted claim beside the Checks tab, where the judged verdict is SUPPORTED" width="100%"></a>
+      <br>
+      <samp><b><a href="https://github.com/ashw1nkumars/paper2sim">paper2sim</a></b></samp>
+      <br>
+      Give it a research paper and it finds the central claim, writes a simulation and runs it. Code, not the model, judges the verdict.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/ashw1nkumars/castle-of-glass"><img src="assets/castle-of-glass.png" alt="castle-of-glass: a 3D chess board with glass panels" width="100%"></a>
       <br>
       <samp><b><a href="https://github.com/ashw1nkumars/castle-of-glass">castle-of-glass</a></b></samp>
       <br>
       A small chess transformer built to play with no search, on a 3D board that shows what it is looking at.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://ashw1nkumars.github.io/banshee-44/"><img src="assets/banshee-44.png" alt="banshee-44: a dot orb that moves with the voice" width="100%"></a>
       <br>
@@ -95,8 +104,6 @@ Real-time AI voice and chat agents, the hard parts:
       <br>
       A small text-to-speech model trained from scratch on a laptop. It runs in your browser.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ashw1nkumars/what-ive-done"><img src="assets/what-ive-done.png" alt="what-ive-done: a session transcript with an activity heatmap" width="100%"></a>
       <br>
@@ -104,6 +111,8 @@ Real-time AI voice and chat agents, the hard parts:
       <br>
       A flight recorder for Claude Code sessions with a replay debugger: scrub through what the agent did, step by step.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ashw1nkumars/akpixelart"><img src="assets/akpixelart.png" alt="akpixelart: a planet drawn from dot-matrix glyphs" width="100%"></a>
       <br>
@@ -111,8 +120,6 @@ Real-time AI voice and chat agents, the hard parts:
       <br>
       GitHub activity as a monochrome glyph-field animation. It drew the picture at the top of this page.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://ashw1nkumars.github.io/holup/"><img src="assets/holup.png" alt="holup: an inspection report with a HOL UP stamp" width="100%"></a>
       <br>
@@ -120,21 +127,14 @@ Real-time AI voice and chat agents, the hard parts:
       <br>
       Checks a GGUF model file before you load it: structure and chat-template inspection, without running anything.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://ashw1nkumars.github.io/deep-stone-crypt/"><img src="assets/deep-stone-crypt.png" alt="deep-stone-crypt: a session log beside the skill it becomes" width="100%"></a>
       <br>
       <samp><b><a href="https://github.com/ashw1nkumars/deep-stone-crypt">deep-stone-crypt</a></b> · <a href="https://ashw1nkumars.github.io/deep-stone-crypt/">site</a></samp>
       <br>
       Turns a finished coding-agent session into a reusable SKILL.md.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ashw1nkumars/paper2sim"><img src="assets/paper2sim.png" alt="paper2sim: a paper sheet with a SUPPORTED stamp beside a plot" width="100%"></a>
-      <br>
-      <samp><b><a href="https://github.com/ashw1nkumars/paper2sim">paper2sim</a></b></samp>
-      <br>
-      Give it a research paper and it finds the central claim, writes a simulation, runs it and returns a verdict.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ashw1nkumars/kingen-aero"><img src="assets/kingen-aero.png" alt="kingen-aero: a 3D aircraft editor with instrument gauges" width="100%"></a>
